@@ -81,5 +81,9 @@
   "{} could not be removed: LoS2Control_Weathers.txt could not be written.": "{} を削除できませんでした。LoS2Control_Weathers.txt に書き込めませんでした。",
   "{} is already on the list.": "{} はすでにリストに登録されています。",
   "{} is not on the list.": "{} はリストにありません。",
-  "{} removed from the list.": "{} をリストから削除しました。"
+  "{} removed from the list.": "{} をリストから削除しました。",
+  "Reads LoS2Control_Weathers.txt and LoS2Control_Weathers_Extra.txt again, after you edited them by hand. A weather that was never saved to a file drops out.": "LoS2Control_Weathers.txt と LoS2Control_Weathers_Extra.txt を手動で編集した後に、再読み込みします。ファイルに保存されていない天候はリストから除外されます。",
+  "Takes the weather that is active now out of LoS2Control_Weathers.txt, so the lanterns follow the schedule again in it. For a weather you added by mistake. LoS2Control_Weathers_Extra.txt is only ever edited by hand: a weather on it stays on the list.": "現在の天候を LoS2Control_Weathers.txt から削除し、その天候では再びランタンがスケジュールに従って点灯します。誤って追加した天候に使用します。LoS2Control_Weathers_Extra.txt は手動でのみ編集できるため、そこに登録された天候はリストに残ります。",
+  "{} is only on LoS2Control_Weathers_Extra.txt, which this menu never changes: remove the line there by hand.": "{} は LoS2Control_Weathers_Extra.txt にのみ登録されています。このメニューからは変更できないため、該当の行を手動で削除してください。",
+  "{} removed from LoS2Control_Weathers.txt, but it is also on LoS2Control_Weathers_Extra.txt, so the lanterns still stay lit in it. Remove the line there by hand.": "{} を LoS2Control_Weathers.txt から削除しましたが、LoS2Control_Weathers_Extra.txt にも登録されているため、この天候ではランタンは点灯したままです。該当の行を手動で削除してください。"
 }
