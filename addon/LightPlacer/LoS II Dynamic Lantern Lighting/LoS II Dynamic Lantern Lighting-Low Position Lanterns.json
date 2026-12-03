@@ -1,0 +1,70 @@
+[
+  {
+    "models": [
+      "medieval lanterns\\medieval_lantern_01_anim.nif",
+      "medieval lanterns\\medieval_lantern_02_anim.nif",
+      "medieval lanterns\\medieval_lantern_03_anim.nif",
+      "medieval lanterns\\medieval_lantern_04_anim.nif",
+      "medieval lanterns\\medieval_lantern_eastmarch.nif",
+      "medieval lanterns\\medieval_lantern_falkreath.nif",
+      "medieval lanterns\\medieval_lantern_markarth.nif",
+      "medieval lanterns\\medieval_lantern_morthal.nif",
+      "Medieval lanterns\\medieval_lantern_morthal_snowy.nif",
+      "medieval lanterns\\medieval_lantern_riften.nif",
+      "medieval lanterns\\medieval_lantern_riverwood.nif",
+      "medieval lanterns\\medieval_lantern_solitude.nif",
+      "medieval lanterns\\medieval_lantern_whiterun.nif",
+      "medieval lanterns\\medieval_lantern_winterhold.nif",
+      "medieval lanterns\\medieval_lantern_winterhold_snow.nif",
+      "nordic lanterns\\nordic_lantern01.nif",
+      "nordic lanterns\\nordic_lantern_snow.nif",
+      "SDlutz Lantern\\los_oldndusty_lantern_anim.nif",
+      "Real Lantern\\real lantern.nif",
+      "SMIM Lantern\\los_smim_lantern_anim.nif",
+      "Witcher Lantern\\witcher_lantern_withcandle_anim.nif"
+    ],
+    "lights": [
+      {
+        "points": [[0.0, 0.0, 15.0]],
+        "data": {
+          "light": "LOS_Candle",
+          "fade": 0.5,
+          "size": 1,
+          "cutoff": 1,
+          "flags": "NoExternalEmittance|PortalStrict|Flicker|InverseSquare|IgnoreScale|Linear",
+          "conditions": [
+            "Self IsInInterior NONE NONE == 0 AND",
+            "Self GetGlobalValue LoS2C_LightsOn NONE == 1"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "models": [
+      "medieval lanterns\\medieval_lantern_01.nif",
+      "medieval lanterns\\medieval_lantern_02.nif",
+      "medieval lanterns\\medieval_lantern_eastmarch_static.nif",
+      "medieval lanterns\\medieval_lantern_falkreath_static.nif",
+      "medieval lanterns\\medieval_lantern_winterhold_static.nif",
+      "medieval lanterns\\medieval_lantern_winterhold_static_snow.nif",
+      "real lantern\\real lantern static.nif"
+      ],
+    "lights": [
+      {
+        "points": [[0.0, 0.0, 15.0]],
+        "data": {
+          "light": "LOS_Candle",
+          "fade": 0.5,
+          "size": 1,
+          "cutoff": 1,
+          "flags": "NoExternalEmittance|PortalStrict|Flicker|InverseSquare|IgnoreScale|Linear",
+          "conditions": [
+            "Self IsInInterior NONE NONE == 0 AND",
+            "Self GetGlobalValue LoS2C_LightsOn NONE == 1"
+          ]
+        }
+      }
+    ]
+  }
+]

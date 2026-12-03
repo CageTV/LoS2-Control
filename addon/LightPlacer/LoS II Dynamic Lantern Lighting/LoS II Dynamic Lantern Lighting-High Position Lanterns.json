@@ -1,0 +1,82 @@
+[
+  {
+    "models": [
+      "medieval lanterns\\medieval_lantern_01_anim-isl.nif",
+      "medieval lanterns\\medieval_lantern_02_anim-isl.nif",
+      "medieval lanterns\\medieval_lantern_03_anim-isl.nif",
+      "medieval lanterns\\medieval_lantern_04_anim-isl.nif",
+      "medieval lanterns\\medieval_lantern_eastmarch-isl.nif",
+      "medieval lanterns\\medieval_lantern_falkreath-isl.nif",
+      "medieval lanterns\\medieval_lantern_markarth-isl.nif",
+      "medieval lanterns\\medieval_lantern_morthal-isl.nif",
+      "Medieval lanterns\\medieval_lantern_morthal_snowy-isl.nif",
+      "medieval lanterns\\medieval_lantern_riften-isl.nif",
+      "medieval lanterns\\medieval_lantern_riverwood-isl.nif",
+      "medieval lanterns\\medieval_lantern_solitude-isl.nif",
+      "medieval lanterns\\medieval_lantern_whiterun-isl.nif",
+      "medieval lanterns\\medieval_lantern_winterhold-isl.nif",
+      "medieval lanterns\\medieval_lantern_winterhold_snow-isl.nif",
+      "nordic lanterns\\nordic_lantern01-isl.nif",
+      "nordic lanterns\\nordic_lantern_snow-isl.nif",
+      "SDlutz Lantern\\los_oldndusty_lantern_anim-isl.nif",
+      "Real Lantern\\real lantern-isl.nif",
+      "SMIM Lantern\\los_smim_lantern_anim-isl.nif",
+      "Witcher Lantern\\witcher_lantern_withcandle_anim-isl.nif"
+    ],
+    "lights": [
+      {
+        "nodes": ["CandleFlameLg"],
+        "data": {
+          "light": "LOS_Candle",
+          "cutoff": 0.1,
+          "fade": 1.5,
+          "flags": "NoExternalEmittance|PortalStrict|Flicker|InverseSquare|IgnoreScale|Linear",
+          "conditions": [
+            "Self IsInInterior NONE NONE == 0 AND",
+            "Self GetGlobalValue LoS2C_LightsOn NONE == 1"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "models": [
+      "medieval lanterns\\medieval_lantern_01_anim-isl.nif",
+      "medieval lanterns\\medieval_lantern_02_anim-isl.nif",
+      "medieval lanterns\\medieval_lantern_03_anim-isl.nif",
+      "medieval lanterns\\medieval_lantern_04_anim-isl.nif",
+      "medieval lanterns\\medieval_lantern_eastmarch-isl.nif",
+      "medieval lanterns\\medieval_lantern_falkreath-isl.nif",
+      "medieval lanterns\\medieval_lantern_markarth-isl.nif",
+      "medieval lanterns\\medieval_lantern_morthal-isl.nif",
+      "Medieval lanterns\\medieval_lantern_morthal_snowy-isl.nif",
+      "medieval lanterns\\medieval_lantern_riften-isl.nif",
+      "medieval lanterns\\medieval_lantern_riverwood-isl.nif",
+      "medieval lanterns\\medieval_lantern_solitude-isl.nif",
+      "medieval lanterns\\medieval_lantern_whiterun-isl.nif",
+      "medieval lanterns\\medieval_lantern_winterhold-isl.nif",
+      "medieval lanterns\\medieval_lantern_winterhold_snow-isl.nif",
+      "nordic lanterns\\nordic_lantern01-isl.nif",
+      "nordic lanterns\\nordic_lantern_snow-isl.nif",
+      "SDlutz Lantern\\los_oldndusty_lantern_anim-isl.nif",
+      "Real Lantern\\real lantern-isl.nif",
+      "SMIM Lantern\\los_smim_lantern_anim-isl.nif",
+      "Witcher Lantern\\witcher_lantern_withcandle_anim-isl.nif"
+    ],
+    "lights": [
+      {
+        "points": [[0.0, 0.0, -60.0]],
+        "data": {
+          "light": "LOS_Candle",
+          "cutoff": 0.1,
+          "fade": 1.5,
+          "flags": "NoExternalEmittance|PortalStrict|Flicker|InverseSquare|IgnoreScale|Linear",
+          "conditions": [
+            "Self IsInInterior NONE NONE == 0 AND",
+            "Self GetGlobalValue LoS2C_LightsOn NONE == 1"
+          ]
+        }
+      }
+    ]
+  }
+]
